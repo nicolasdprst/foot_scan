@@ -1,2 +1,12 @@
 .venv/
+__pycache__/
+.ipynb_checkpoints/
+
+data/external/
+data/football_players_yolo/
+
+data/outputs/
 result/
+
+model/*.pt
+model/*.context.npz
